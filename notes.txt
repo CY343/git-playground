@@ -1,2 +1,3 @@
 Hello git
 A second line
+Line for commit A
